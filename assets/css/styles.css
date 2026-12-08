@@ -2923,7 +2923,7 @@ main, main section, .container, .grid { min-width:0; }
 }
 
 /* Give the Data stack its own screen so the Projects section begins after it. */
-.dataprojects.section {
+#data-projects.dataprojects.section {
     display: flex;
     min-height: 100vh;
     min-height: 100svh;
